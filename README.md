@@ -29,7 +29,7 @@ DM Ticket Bot allows users to contact server staff through the bot's DMs. It aut
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DM-Ticket-Bot.git
+git clone https://github.com/Mono-ops-eng/DM-Ticket-Bot.git
 cd DM-Ticket-Bot
 ```
 
